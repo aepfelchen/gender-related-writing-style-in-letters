@@ -22,11 +22,14 @@ Park, Gwanghun (2024). Stilometrische Analyse zur Korrelation von Brief und Gesc
 ├── src
 │   ├── tools
 │   │   ├── __init__.py
+│   │   ├── anlaysing.py: To analyze texts by using descriptive statistics and POS tagging.
 │   │   ├── cleaner.py: To remove unnecessary noise from texts.
 │   │   ├── gender.py: To generate gender metadata for each correspondent. 
 │   │   ├── gnd_extraction.py: To extract GND info.
 │   │   ├── kaws_extraction.py: To extract letters data.
 │   │   ├── language.py: To generate language metadata for each text.
+│   │   ├── utils.py: To perform other roles.
+│   │   ├── visualization.py: To visualize metadata, in order to understand the data structure.
 │   ├── __init__.py
 │   ├── data_extraction.ipynb: Extract letters data and their metadata from source data.
 │   ├── data_matching_by_gender.ipynb: Extract GND data to match names with gender.
